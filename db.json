@@ -1,0 +1,67 @@
+{
+  "profesores": [
+    {
+      "nombre": "Sergi",
+      "apellido": "Code",
+      "materias": [
+        {
+          "nombre": "NodeJs desde cero"
+        },
+        {
+          "nombre": "ReactJs desde cero"
+        },
+        {
+          "nombre": "JavaScript desde cero"
+        }
+      ],
+      "id": "30e6"
+    },
+    {
+      "id": "baca",
+      "nombre": "Camilaa",
+      "apellido": "Ruiz valdez",
+      "materias": [
+        {
+          "nombre": "Quimica intermedia"
+        },
+        {
+          "nombre": "Biologia desde cero"
+        }
+      ]
+    }
+  ],
+  "alumnos": [
+    {
+      "nombre": "Camilo",
+      "apellido": "Salvatore",
+      "promedio": 8.2,
+      "id": "1f5f"
+    },
+    {
+      "nombre": "Alfonsina",
+      "apellido": "Storni",
+      "promedio": 10,
+      "id": "aaa6"
+    }
+  ],
+  "cursos": [
+    {
+      "nombre": "NodeJs desde cero",
+      "duracion": 7,
+      "dificultad": "intermedia",
+      "id": "01c5"
+    },
+    {
+      "nombre": "ReactJs desde cero",
+      "duracion": 8,
+      "dificultad": "intermedia",
+      "id": "deef"
+    },
+    {
+      "nombre": "Angular 17 desde cero",
+      "duracion": 8,
+      "dificultad": "alta",
+      "id": "9a14"
+    }
+  ]
+}
